@@ -160,6 +160,21 @@
 		FEFDBB2229BF445100264276 /* ZipZap.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = FEFDBB1C29BF444A00264276 /* ZipZap.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		FEFDBB2329BF445E00264276 /* JLDialUnit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FEFDBB1929BF444900264276 /* JLDialUnit.framework */; };
 		FEFDBB2429BF445E00264276 /* JLDialUnit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = FEFDBB1929BF444900264276 /* JLDialUnit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		77C979C565FDFAA70706E82D /* FMDatabase.m in Sources */ = {isa = PBXBuildFile; fileRef = AFAB23B856AC9D2DFC76FA90 /* FMDatabase.m */; };
+		F96A74A6F6620F44054366F5 /* FMDatabaseAdditions.m in Sources */ = {isa = PBXBuildFile; fileRef = DDE32F2A2821ADD965A3F8C5 /* FMDatabaseAdditions.m */; };
+		423ABED3A7C89D1F6D01FCA2 /* FMDatabasePool.m in Sources */ = {isa = PBXBuildFile; fileRef = D14E9CC7CDC87B50BF880A70 /* FMDatabasePool.m */; };
+		779AD66D61FD25622BF7E2B4 /* FMDatabaseQueue.m in Sources */ = {isa = PBXBuildFile; fileRef = 20D6BDCF9065DEE1B70A6F11 /* FMDatabaseQueue.m */; };
+		00C0D87DB85290917C7728DD /* FMResultSet.m in Sources */ = {isa = PBXBuildFile; fileRef = 10367C3F79DBCC310D5BE59B /* FMResultSet.m */; };
+		458A8FFF4B9C11723EF15799 /* MJExtensionConst.m in Sources */ = {isa = PBXBuildFile; fileRef = 3686BC0E961B3C79D90427E7 /* MJExtensionConst.m */; };
+		F3BB742762AE09F14C72577C /* MJFoundation.m in Sources */ = {isa = PBXBuildFile; fileRef = 3E452DF47CFF43727F0DEAD5 /* MJFoundation.m */; };
+		48F9578EAB2CBCF664E6A8CF /* MJProperty.m in Sources */ = {isa = PBXBuildFile; fileRef = B79F9BEB544D3983EA5E2370 /* MJProperty.m */; };
+		4678B7F48C2CB1DE4FD48E25 /* MJPropertyKey.m in Sources */ = {isa = PBXBuildFile; fileRef = 231431066A32A2FAC37D369C /* MJPropertyKey.m */; };
+		A34F7C3E17F484CB4419BA32 /* MJPropertyType.m in Sources */ = {isa = PBXBuildFile; fileRef = 6A414DBBD79DB31765AA413A /* MJPropertyType.m */; };
+		8D49120F847301AD11127806 /* NSObject+MJClass.m in Sources */ = {isa = PBXBuildFile; fileRef = 961F83E8322089C1867780D2 /* NSObject+MJClass.m */; };
+		BFFA9F3B8109CC8C3D3FCEFB /* NSObject+MJCoding.m in Sources */ = {isa = PBXBuildFile; fileRef = 4718D734A406587C38B5472A /* NSObject+MJCoding.m */; };
+		0BB3B0BC8A45867CBB8D32E1 /* NSObject+MJKeyValue.m in Sources */ = {isa = PBXBuildFile; fileRef = 72D098AE1B30D7323DA7A9BC /* NSObject+MJKeyValue.m */; };
+		58A5A74A8EEF8187E88E52CE /* NSObject+MJProperty.m in Sources */ = {isa = PBXBuildFile; fileRef = 4DB1F91AFE3CBD70A801EB29 /* NSObject+MJProperty.m */; };
+		BDFDD4B60F1C7063C57955D3 /* NSString+MJExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = DCBF0D661A56C98ADB50C8CB /* NSString+MJExtension.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -338,6 +353,21 @@
 		FEFDBB1A29BF444900264276 /* DFUnits.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = DFUnits.framework; sourceTree = "<group>"; };
 		FEFDBB1B29BF444A00264276 /* JL_BLEKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = JL_BLEKit.framework; sourceTree = "<group>"; };
 		FEFDBB1C29BF444A00264276 /* ZipZap.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = ZipZap.framework; sourceTree = "<group>"; };
+		AFAB23B856AC9D2DFC76FA90 /* FMDatabase.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "FMDatabase.m"; path = "Pods/FMDB/src/fmdb/FMDatabase.m"; sourceTree = SOURCE_ROOT; };
+		DDE32F2A2821ADD965A3F8C5 /* FMDatabaseAdditions.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "FMDatabaseAdditions.m"; path = "Pods/FMDB/src/fmdb/FMDatabaseAdditions.m"; sourceTree = SOURCE_ROOT; };
+		D14E9CC7CDC87B50BF880A70 /* FMDatabasePool.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "FMDatabasePool.m"; path = "Pods/FMDB/src/fmdb/FMDatabasePool.m"; sourceTree = SOURCE_ROOT; };
+		20D6BDCF9065DEE1B70A6F11 /* FMDatabaseQueue.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "FMDatabaseQueue.m"; path = "Pods/FMDB/src/fmdb/FMDatabaseQueue.m"; sourceTree = SOURCE_ROOT; };
+		10367C3F79DBCC310D5BE59B /* FMResultSet.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "FMResultSet.m"; path = "Pods/FMDB/src/fmdb/FMResultSet.m"; sourceTree = SOURCE_ROOT; };
+		3686BC0E961B3C79D90427E7 /* MJExtensionConst.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "MJExtensionConst.m"; path = "Pods/MJExtension/MJExtension/MJExtensionConst.m"; sourceTree = SOURCE_ROOT; };
+		3E452DF47CFF43727F0DEAD5 /* MJFoundation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "MJFoundation.m"; path = "Pods/MJExtension/MJExtension/MJFoundation.m"; sourceTree = SOURCE_ROOT; };
+		B79F9BEB544D3983EA5E2370 /* MJProperty.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "MJProperty.m"; path = "Pods/MJExtension/MJExtension/MJProperty.m"; sourceTree = SOURCE_ROOT; };
+		231431066A32A2FAC37D369C /* MJPropertyKey.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "MJPropertyKey.m"; path = "Pods/MJExtension/MJExtension/MJPropertyKey.m"; sourceTree = SOURCE_ROOT; };
+		6A414DBBD79DB31765AA413A /* MJPropertyType.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "MJPropertyType.m"; path = "Pods/MJExtension/MJExtension/MJPropertyType.m"; sourceTree = SOURCE_ROOT; };
+		961F83E8322089C1867780D2 /* NSObject+MJClass.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "NSObject+MJClass.m"; path = "Pods/MJExtension/MJExtension/NSObject+MJClass.m"; sourceTree = SOURCE_ROOT; };
+		4718D734A406587C38B5472A /* NSObject+MJCoding.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "NSObject+MJCoding.m"; path = "Pods/MJExtension/MJExtension/NSObject+MJCoding.m"; sourceTree = SOURCE_ROOT; };
+		72D098AE1B30D7323DA7A9BC /* NSObject+MJKeyValue.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "NSObject+MJKeyValue.m"; path = "Pods/MJExtension/MJExtension/NSObject+MJKeyValue.m"; sourceTree = SOURCE_ROOT; };
+		4DB1F91AFE3CBD70A801EB29 /* NSObject+MJProperty.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "NSObject+MJProperty.m"; path = "Pods/MJExtension/MJExtension/NSObject+MJProperty.m"; sourceTree = SOURCE_ROOT; };
+		DCBF0D661A56C98ADB50C8CB /* NSString+MJExtension.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "NSString+MJExtension.m"; path = "Pods/MJExtension/MJExtension/NSString+MJExtension.m"; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -345,14 +375,13 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FEFDBB2329BF445E00264276 /* JLDialUnit.framework in Frameworks */,
 				FEFDBB1E29BF444A00264276 /* DFUnits.framework in Frameworks */,
+				FEFDBB2329BF445E00264276 /* JLDialUnit.framework in Frameworks */,
 				FEFDBB2129BF445000264276 /* ZipZap.framework in Frameworks */,
 				FEA6587A2D22879A00FB7469 /* ABParTool.framework in Frameworks */,
 				FE70FA94263A613F00074260 /* GRDFUSDK.framework in Frameworks */,
 				FEA658792D22872100FB7469 /* VeepooBleSDK.framework in Frameworks */,
 				FEFDBB1F29BF444A00264276 /* JL_BLEKit.framework in Frameworks */,
-				AED6550F5A15F5F576BC2162 /* Pods_VeepooBleSDKDemo.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -560,6 +589,7 @@
 		67CB1C9E1E52D26E00805649 = {
 			isa = PBXGroup;
 			children = (
+				9E22C45BE79094B766BA983C /* VendoredPods */,
 				67CB1CA91E52D26E00805649 /* VeepooBleSDKDemo */,
 				67CB1CA81E52D26E00805649 /* Products */,
 				67CB1CBE1E52D49D00805649 /* VeepooBleSDK-Brigding-Header.h */,
@@ -913,6 +943,28 @@
 			path = "多导心电";
 			sourceTree = "<group>";
 		};
+		9E22C45BE79094B766BA983C /* VendoredPods */ = {
+			isa = PBXGroup;
+			children = (
+				AFAB23B856AC9D2DFC76FA90 /* FMDatabase.m */,
+				DDE32F2A2821ADD965A3F8C5 /* FMDatabaseAdditions.m */,
+				D14E9CC7CDC87B50BF880A70 /* FMDatabasePool.m */,
+				20D6BDCF9065DEE1B70A6F11 /* FMDatabaseQueue.m */,
+				10367C3F79DBCC310D5BE59B /* FMResultSet.m */,
+				3686BC0E961B3C79D90427E7 /* MJExtensionConst.m */,
+				3E452DF47CFF43727F0DEAD5 /* MJFoundation.m */,
+				B79F9BEB544D3983EA5E2370 /* MJProperty.m */,
+				231431066A32A2FAC37D369C /* MJPropertyKey.m */,
+				6A414DBBD79DB31765AA413A /* MJPropertyType.m */,
+				961F83E8322089C1867780D2 /* NSObject+MJClass.m */,
+				4718D734A406587C38B5472A /* NSObject+MJCoding.m */,
+				72D098AE1B30D7323DA7A9BC /* NSObject+MJKeyValue.m */,
+				4DB1F91AFE3CBD70A801EB29 /* NSObject+MJProperty.m */,
+				DCBF0D661A56C98ADB50C8CB /* NSString+MJExtension.m */,
+			);
+			name = VendoredPods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -920,12 +972,13 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 67CB1CB91E52D26E00805649 /* Build configuration list for PBXNativeTarget "VeepooBleSDKDemo" */;
 			buildPhases = (
+				DCD14DEB2605B53E0EA83C09 /* Retarget Vendored Frameworks For Simulator */,
 				9008D6A8C6EF4C9C4EB3BC08 /* [CP] Check Pods Manifest.lock */,
 				67CB1CA31E52D26E00805649 /* Sources */,
 				67CB1CA41E52D26E00805649 /* Frameworks */,
 				67CB1CA51E52D26E00805649 /* Resources */,
-				386793E3EB2AC5A868B17AF0 /* [CP] Embed Pods Frameworks */,
 				FE70FA96263A613F00074260 /* Embed Frameworks */,
+				915F373E749A3126F273B496 /* Patch Embedded Frameworks For Simulator */,
 			);
 			buildRules = (
 			);
@@ -1039,6 +1092,36 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
+		DCD14DEB2605B53E0EA83C09 /* Retarget Vendored Frameworks For Simulator */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Retarget Vendored Frameworks For Simulator";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"$SRCROOT/Scripts/simulator-frameworks.sh\" prepare\n";
+		};
+		915F373E749A3126F273B496 /* Patch Embedded Frameworks For Simulator */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Patch Embedded Frameworks For Simulator";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"$SRCROOT/Scripts/simulator-frameworks.sh\" embed\n";
+		};
 		386793E3EB2AC5A868B17AF0 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -1084,6 +1167,21 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				77C979C565FDFAA70706E82D /* FMDatabase.m in Sources */,
+				F96A74A6F6620F44054366F5 /* FMDatabaseAdditions.m in Sources */,
+				423ABED3A7C89D1F6D01FCA2 /* FMDatabasePool.m in Sources */,
+				779AD66D61FD25622BF7E2B4 /* FMDatabaseQueue.m in Sources */,
+				00C0D87DB85290917C7728DD /* FMResultSet.m in Sources */,
+				458A8FFF4B9C11723EF15799 /* MJExtensionConst.m in Sources */,
+				F3BB742762AE09F14C72577C /* MJFoundation.m in Sources */,
+				48F9578EAB2CBCF664E6A8CF /* MJProperty.m in Sources */,
+				4678B7F48C2CB1DE4FD48E25 /* MJPropertyKey.m in Sources */,
+				A34F7C3E17F484CB4419BA32 /* MJPropertyType.m in Sources */,
+				8D49120F847301AD11127806 /* NSObject+MJClass.m in Sources */,
+				BFFA9F3B8109CC8C3D3FCEFB /* NSObject+MJCoding.m in Sources */,
+				0BB3B0BC8A45867CBB8D32E1 /* NSObject+MJKeyValue.m in Sources */,
+				58A5A74A8EEF8187E88E52CE /* NSObject+MJProperty.m in Sources */,
+				BDFDD4B60F1C7063C57955D3 /* NSString+MJExtension.m in Sources */,
 				6707B0A11E72504A00207523 /* VPSettingBrightController.swift in Sources */,
 				FEF1EEC52DF97AA3006ACCC8 /* VPManualTestDataVC.swift in Sources */,
 				FEF1EEC62DF97AA3006ACCC8 /* VPAutoMonitSwitchVC.swift in Sources */,
@@ -1320,16 +1418,22 @@
 					"$(PROJECT_DIR)/VeepooBleSDKDemo",
 					"$(PROJECT_DIR)",
 				);
-				HEADER_SEARCH_PATHS = "";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"$(PROJECT_DIR)/build-support/SimulatorFrameworks",
+					"$(PROJECT_DIR)/VeepooBleSDKDemo",
+					"$(PROJECT_DIR)",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Pods/FMDB/src/fmdb",
+					"$(SRCROOT)/Pods/MJExtension/MJExtension",
+				);
 				INFOPLIST_FILE = VeepooBleSDKDemo/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MARKETING_VERSION = 2.9.23;
 				OTHER_LDFLAGS = (
-					"$(inherited)",
-					"-framework",
-					"\"FMDB\"",
 					"-ObjC",
+					"-lsqlite3",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.veepoo.VeepooBleSDKDemoTestFlight;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1352,16 +1456,22 @@
 					"$(PROJECT_DIR)/VeepooBleSDKDemo",
 					"$(PROJECT_DIR)",
 				);
-				HEADER_SEARCH_PATHS = "";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"$(PROJECT_DIR)/build-support/SimulatorFrameworks",
+					"$(PROJECT_DIR)/VeepooBleSDKDemo",
+					"$(PROJECT_DIR)",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Pods/FMDB/src/fmdb",
+					"$(SRCROOT)/Pods/MJExtension/MJExtension",
+				);
 				INFOPLIST_FILE = VeepooBleSDKDemo/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MARKETING_VERSION = 2.9.23;
 				OTHER_LDFLAGS = (
-					"$(inherited)",
-					"-framework",
-					"\"FMDB\"",
 					"-ObjC",
+					"-lsqlite3",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.veepoo.VeepooBleSDKDemoTestFlight;
 				PRODUCT_NAME = "$(TARGET_NAME)";
